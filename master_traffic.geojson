@@ -6,13 +6,27 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    30.4346635589,
+                    39.8106055059
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-11-29T11:00:15.443013"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     30.4332808802,
                     39.8097391754
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660064"
+                "updated_at": "2026-11-29T11:00:15.443033"
             }
         },
         {
@@ -26,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660076"
+                "updated_at": "2026-11-29T11:00:15.443038"
             }
         },
         {
@@ -40,7 +54,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660079"
+                "updated_at": "2026-11-29T11:00:15.443041"
             }
         },
         {
@@ -54,7 +68,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660082"
+                "updated_at": "2026-11-29T11:00:15.443045"
             }
         },
         {
@@ -62,13 +76,111 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5146859238,
-                    39.7787878238
+                    30.4957401404,
+                    39.7503858869
                 ]
             },
             "properties": {
                 "category_code": 6,
-                "updated_at": "2026-11-29T02:39:31.660084"
+                "updated_at": "2026-11-29T11:00:15.443049"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5025422225,
+                    39.760752667
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443052"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5009409437,
+                    39.7647236547
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-11-29T11:00:15.443055"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5103648851,
+                    39.78365201
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443059"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5112889061,
+                    39.7752097729
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443062"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5117717037,
+                    39.7964353978
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443065"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5154382834,
+                    39.7918153069
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443068"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5107725809,
+                    39.7682628216
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443072"
             }
         },
         {
@@ -82,7 +194,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660087"
+                "updated_at": "2026-11-29T11:00:15.443080"
             }
         },
         {
@@ -96,7 +208,35 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-29T02:39:31.660089"
+                "updated_at": "2026-11-29T11:00:15.443084"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5232126663,
+                    39.7970643909
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443088"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5423234055,
+                    39.7424103838
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T11:00:15.443091"
             }
         },
         {
@@ -113,7 +253,7 @@
                 "description": "Anadolu Otoyolu Kavşağı FSM-Ataşehir yönü geçici servis bağlantı yolu platformunda üstyapı onarım çalışmaları nedeniyle 29.11.2026 tarihinde 00:00-06:00 saatleri arasında FSM-15 Temmuz Şehitler Köprüsü/Ataşehir yönü geçici servis bağlantı yolu trafiğe kapatılacak olup, Sürücüler, Anadolu Otoyolu Kavşağı Kozyatağı yönündeki Ataşehir/Yenisahra/K.Bakkalköy otoyol çıkışından çıkış yaparak 15 Temmuz Şehitler Köprüsü/Ataşehir istikametine veya Kozyatağı Kavşağından 15 Temmuz Şehitler Köprüsü istikametine gidebileceklerdir.",
                 "extracted_keyword": "Anadolu Otoyolu Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-11-29T02:39:33.095295"
+                "updated_at": "2026-11-29T11:00:16.863555"
             }
         },
         {
@@ -130,7 +270,7 @@
                 "description": "Aydın-Denizli Otoyolunun 4-8.km.leri arasında 26.11.2026 tarihinden itibaren yürütülecek olan üst yapı onarım çalışması için  Aydın istikametinde sağ ve orta şerit trafiğe kapatılmış olup trafik akışı sol şeritten kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Denizli Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T02:39:33.154377"
+                "updated_at": "2026-11-29T11:00:16.919245"
             }
         },
         {
@@ -147,7 +287,7 @@
                 "description": "Ankara-Niğde Otoyolu, Pozantı Kavşağı İncek İstikametinde üst yapı çalışması nedeniyle İncek İstikameti Orta üç Şerit ve İstanbul Eskişehir İstikameti Sağ tek Şerit Trafiğe  Kapalı olup Trafik Kontrollü Olarak Diğer Şeritlerden Verilmektedir.",
                 "extracted_keyword": "Niğde Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T02:39:33.218095"
+                "updated_at": "2026-11-29T11:00:16.971195"
             }
         },
         {
@@ -164,7 +304,7 @@
                 "description": "Niğde-Pozantı Otoyolun Pozantı bağlantısın 2-3.km.leri arasında  köprü genleşme derzi onarım çalışması nedeniyle ulaşım diğer şeritten sağlanmaktadır.",
                 "extracted_keyword": "Pozantı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T02:39:33.283991"
+                "updated_at": "2026-11-29T11:00:17.031288"
             }
         },
         {
@@ -181,7 +321,75 @@
                 "description": "Samsun-Ordu yolunun 9.km.sinde  22.11.2026 tarihinden itibaren  Belediye Evleri Viyadüğü üzerinde genleşme derzi onarım çalışmaları nedeniyle 22:00-06:00 saatleri aralığında trafik alt tali yoldan kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Samsun Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T02:39:33.353934"
+                "updated_at": "2026-11-29T11:00:17.101081"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    39.22031,
+                    41.047783
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Beşikdüzü-Trabzon yolunun 41-46.km.leri (Yıldızlı-Beşirli arası) arasındaki muhtelif kesimlerde 23.11.2026-06.12.2026 tarihlerinde yapılacak olan trafik baş üstü levha montaj çalışması nedeniyle bölünmüş yolun her iki yönünde ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Beşikdüzü Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-29T11:00:17.153346"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2742258,
+                    40.612268
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Bursa-Bilecik Devlet yolunun 17-34.km.leri arasında aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Bursa Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-29T11:00:17.224130"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    32.461342,
+                    37.8869863
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Antalya-Alanya-Gazipaşa yolunun 38-44.km.leri arasında asfalt yenileme çalışmaları nedeniyle Alanya-Antalya istikameti (Alanya Tünelleri) trafiğe kapatılmıştır. Ulaşım Antalya-Alanya istikametinden iki yönlü ve kontrollü şekilde sağlanmaktadır.",
+                "extracted_keyword": "Antalya Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-29T11:00:17.316171"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    31.5167049,
+                    41.2907465
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Zonguldak-Devrek-Mengen yolunun 50-53.km.leri arasında üstyapı yenileme çalışmaları nedeniyle bölünmüş yolun Ankara istikameti trafiğe kapatılmıştır. Ulaşım bölünmüş yolun Zonguldak istikametinden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Zonguldak Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-29T11:00:17.419358"
             }
         }
     ]
