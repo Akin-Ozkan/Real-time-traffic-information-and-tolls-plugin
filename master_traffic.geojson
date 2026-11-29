@@ -12,21 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254167"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4419350276,
-                    39.8020640598
-                ]
-            },
-            "properties": {
-                "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254206"
+                "updated_at": "2026-11-29T02:39:31.660064"
             }
         },
         {
@@ -40,7 +26,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254210"
+                "updated_at": "2026-11-29T02:39:31.660076"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4419350276,
+                    39.8020640598
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-11-29T02:39:31.660079"
             }
         },
         {
@@ -54,7 +54,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254212"
+                "updated_at": "2026-11-29T02:39:31.660082"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5146859238,
+                    39.7787878238
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-11-29T02:39:31.660084"
             }
         },
         {
@@ -68,7 +82,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254214"
+                "updated_at": "2026-11-29T02:39:31.660087"
             }
         },
         {
@@ -82,7 +96,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-11-28T21:41:13.254220"
+                "updated_at": "2026-11-29T02:39:31.660089"
             }
         },
         {
@@ -99,7 +113,7 @@
                 "description": "Anadolu Otoyolu Kavşağı FSM-Ataşehir yönü geçici servis bağlantı yolu platformunda üstyapı onarım çalışmaları nedeniyle 29.11.2026 tarihinde 00:00-06:00 saatleri arasında FSM-15 Temmuz Şehitler Köprüsü/Ataşehir yönü geçici servis bağlantı yolu trafiğe kapatılacak olup, Sürücüler, Anadolu Otoyolu Kavşağı Kozyatağı yönündeki Ataşehir/Yenisahra/K.Bakkalköy otoyol çıkışından çıkış yaparak 15 Temmuz Şehitler Köprüsü/Ataşehir istikametine veya Kozyatağı Kavşağından 15 Temmuz Şehitler Köprüsü istikametine gidebileceklerdir.",
                 "extracted_keyword": "Anadolu Otoyolu Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-11-28T21:41:14.835507"
+                "updated_at": "2026-11-29T02:39:33.095295"
             }
         },
         {
@@ -116,7 +130,7 @@
                 "description": "Aydın-Denizli Otoyolunun 4-8.km.leri arasında 26.11.2026 tarihinden itibaren yürütülecek olan üst yapı onarım çalışması için  Aydın istikametinde sağ ve orta şerit trafiğe kapatılmış olup trafik akışı sol şeritten kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Denizli Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-28T21:41:14.984815"
+                "updated_at": "2026-11-29T02:39:33.154377"
             }
         },
         {
@@ -133,7 +147,7 @@
                 "description": "Ankara-Niğde Otoyolu, Pozantı Kavşağı İncek İstikametinde üst yapı çalışması nedeniyle İncek İstikameti Orta üç Şerit ve İstanbul Eskişehir İstikameti Sağ tek Şerit Trafiğe  Kapalı olup Trafik Kontrollü Olarak Diğer Şeritlerden Verilmektedir.",
                 "extracted_keyword": "Niğde Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-28T21:41:15.146803"
+                "updated_at": "2026-11-29T02:39:33.218095"
             }
         },
         {
@@ -150,7 +164,7 @@
                 "description": "Niğde-Pozantı Otoyolun Pozantı bağlantısın 2-3.km.leri arasında  köprü genleşme derzi onarım çalışması nedeniyle ulaşım diğer şeritten sağlanmaktadır.",
                 "extracted_keyword": "Pozantı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-28T21:41:15.287285"
+                "updated_at": "2026-11-29T02:39:33.283991"
             }
         },
         {
@@ -167,58 +181,7 @@
                 "description": "Samsun-Ordu yolunun 9.km.sinde  22.11.2026 tarihinden itibaren  Belediye Evleri Viyadüğü üzerinde genleşme derzi onarım çalışmaları nedeniyle 22:00-06:00 saatleri aralığında trafik alt tali yoldan kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Samsun Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-28T21:41:15.441287"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    39.22031,
-                    41.047783
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Beşikdüzü-Trabzon yolunun 41-46.km.leri (Yıldızlı-Beşirli arası) arasındaki muhtelif kesimlerde 23.11.2026-06.12.2026 tarihlerinde yapılacak olan trafik baş üstü levha montaj çalışması nedeniyle bölünmüş yolun her iki yönünde ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Beşikdüzü Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-28T21:41:15.570427"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.2742258,
-                    40.612268
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Bursa-Bilecik Devlet yolunun 17-34.km.leri arasında aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Bursa Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-28T21:41:15.720034"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    35.4743237,
-                    38.8250213
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Yedisu-Erzincan İl Sınr. yolunun  2-5.km.leri arasında 18.11.2026 tarihinden itibaren Karasu 2  köprüsünün bakım onarım çalışmaları nedeniyle Erzincan  istikameti  kapatılmış olup ulaşım Erzurum  istikametinden iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Yedisu Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-28T21:41:16.132520"
+                "updated_at": "2026-11-29T02:39:33.353934"
             }
         }
     ]
