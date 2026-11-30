@@ -15,7 +15,7 @@
                 "description": "Kınalı-Tekirdağ-Çanakkale-Savaştepe Otoyolu Projesi Malkara-Çanakkale (1915 Çanakkale Köprüsü dahil) Kesimi Otoyolu'nun O-6/13 Km:008 ile O-6/20 Km:003 (Proje Km: 116+250-192+050) arasında muhtelif kesimlerde bakım-onarım çalışmaları kapsamında çalışma progmına göre trafik işaretlemesi Çanakkale - Tekirdağ istikametlerinde bant aktarma yapılacak olup, trafik akışı karşı yönden iki yönlü olarak sağlanacaktır. Çalışmalara 01.11.2026 tarihinde başlanmış olmakla beraber çalışmaların 30.11.2026 tarihinde tamamlanması planlanmaktadır.",
                 "extracted_keyword": "Savaştepe Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T19:08:52.928584"
+                "updated_at": "2026-11-30T01:20:57.039880"
             }
         },
         {
@@ -32,7 +32,7 @@
                 "description": "Menemen-Aliağa-Çandarlı Otoyolunun 0-3.km.leri arası Çanakkale istikameti (O33/03-003 ile O33/A1-1-000 KKN arasında) 06-11.2026-31.12.2026 tarihlerinde emniyet şeridi ile sağ şeritler trafiğe kapatılacak olup ulaşım orta sol şeritten sağlanacaktır.",
                 "extracted_keyword": "Çandarlı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.024062"
+                "updated_at": "2026-11-30T01:20:57.150061"
             }
         },
         {
@@ -49,7 +49,7 @@
                 "description": "Mersin-Çeşmeli Otolunun 0-1.km.leri arasında üstyapı onarım çalışmaları nedeniyle trafik kontrollü olarak verilmektedir. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Mersin Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.127635"
+                "updated_at": "2026-11-30T01:20:57.256905"
             }
         },
         {
@@ -66,7 +66,7 @@
                 "description": "Konya-Karapınar yolunun 10-11.km.leri arası Karapınar Giriş Kavşağında sağ platformda ayrılım ve katılım şeritlerinin yapımı nedeniyle, sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Karapınar Giriş Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.204469"
+                "updated_at": "2026-11-30T01:20:57.359717"
             }
         },
         {
@@ -83,41 +83,7 @@
                 "description": "Ankara-Kırıkkale yolunda DDY Köprüsünün yaklaşım dolgularının iyileştirme çalışmalar nedeniyle 0+000-1+100 km. arası Ankara - Kırıkkale istikameti trafiğe kapatılarak, ulaşım servis yolundan kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Kırıkkale yolunda DDY Köprüsü",
                 "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.301195"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    34.7068657,
-                    37.9797563
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Kayseri-Pınarbaşı yolunun 24-29.km.leri arasında Hendek çalışması yapılacağından dolayı şerit daraltması yapılacaktır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmesi gerekmektedir",
-                "extracted_keyword": "Kayseri Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.385805"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    37.414667,
-                    40.7049819
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Fatsa-Ordu-Piraziz yolunun 46-48 km.leri arasında Ordu yönündeki yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Fatsa Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-29T19:08:53.449255"
+                "updated_at": "2026-11-30T01:20:57.484143"
             }
         }
     ]
