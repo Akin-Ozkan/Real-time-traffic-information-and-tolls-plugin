@@ -15,7 +15,7 @@
                 "description": "İzmir Çevre yolu Bornova Viyadüğü, İzmir Çevre yolu Üniversite kavşağı Ankara caddesinden Karşıyaka yönü bağlantı kolunda) gürültü perdesi yapım çalışmaları nedeniyle 28.11.2026 ile 06.12.2026 tarihleri 00:00 ile 07:00 saatleri arasında bağlantı kolu trafiğe kapatılarak sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "İzmir Çevre yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:51.527179"
+                "updated_at": "2026-11-30T23:22:48.596889"
             }
         },
         {
@@ -32,7 +32,7 @@
                 "description": "Menemen-Aliağa-Çandarlı Otoyolunun 0-3.km.leri arası Çanakkale istikameti (O33/03-003 ile O33/A1-1-000 KKN arasında) 06-11.2026-31.12.2026 tarihlerinde emniyet şeridi ile sağ şeritler trafiğe kapatılacak olup ulaşım orta sol şeritten sağlanacaktır.",
                 "extracted_keyword": "Çandarlı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:51.610831"
+                "updated_at": "2026-11-30T23:22:48.681455"
             }
         },
         {
@@ -49,7 +49,7 @@
                 "description": "Mersin-Çeşmeli Otolunun 0-1.km.leri arasında üstyapı onarım çalışmaları nedeniyle trafik kontrollü olarak verilmektedir. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Mersin Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:51.702403"
+                "updated_at": "2026-11-30T23:22:48.792636"
             }
         },
         {
@@ -66,7 +66,7 @@
                 "description": "Konya-Karapınar yolunun 10-11.km.leri arası Karapınar Giriş Kavşağında sağ platformda ayrılım ve katılım şeritlerinin yapımı nedeniyle, sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Karapınar Giriş Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:51.767830"
+                "updated_at": "2026-11-30T23:22:48.873526"
             }
         },
         {
@@ -83,7 +83,58 @@
                 "description": "Ankara-Kırıkkale yolunda DDY Köprüsünün yaklaşım dolgularının iyileştirme çalışmalar nedeniyle 0+000-1+100 km. arası Ankara - Kırıkkale istikameti trafiğe kapatılarak, ulaşım servis yolundan kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Kırıkkale yolunda DDY Köprüsü",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:51.831685"
+                "updated_at": "2026-11-30T23:22:48.951816"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    37.414667,
+                    40.7049819
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Fatsa-Ordu-Piraziz yolunun 46-48 km.leri arasında Ordu yönündeki yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Fatsa Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-30T23:22:49.065162"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.541161,
+                    39.129055
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Malatya-Elazığ yolunun 62-63.km.leri arasında bulunan Tohma Köprüsünde sanat yapıları çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Tohma Köprüsü",
+                "category": "road_work",
+                "updated_at": "2026-11-30T23:22:49.146385"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.3831778,
+                    36.6368002
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Seydikemer-Söğüt yolunun 0-9.km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Seydikemer Yolu",
+                "category": "road_work",
+                "updated_at": "2026-11-30T23:22:49.222242"
             }
         },
         {
@@ -100,7 +151,7 @@
                 "description": "Çanakkale-Ezine-Ayvacık yolunun 20-24.km.leri arasında yol yapım çalışmaları nedeniyle bölünmüş yolun Çanakkale-Ezine istikameti trafiğe kapatılmış olup, ulaşım Ezine-Çanakkale istikametinden çift yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Çanakkale Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T10:06:52.082066"
+                "updated_at": "2026-11-30T23:22:49.288946"
             }
         }
     ]
