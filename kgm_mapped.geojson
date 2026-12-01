@@ -6,16 +6,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    27.0915359,
-                    38.4888676
+                    37.9874134,
+                    37.024721
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "İzmir Çevre yolu Bornova Viyadüğü, İzmir Çevre yolu Üniversite kavşağı Ankara caddesinden Karşıyaka yönü bağlantı kolunda) gürültü perdesi yapım çalışmaları nedeniyle 28.11.2026 ile 06.12.2026 tarihleri 00:00 ile 07:00 saatleri arasında bağlantı kolu trafiğe kapatılarak sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "İzmir Çevre yolu",
+                "description": "Gaziantep-Şanlıurfa Otoyolunun Birecik Kavşağı-Suruç Kavşağı Kesimi 6-10.km.leri arasında üstyapı onarım çalışmaları nedeniyle Şanlıurfa istikametinde 2 şerit trafiğe kapatılarak ulaşım sol şeritten kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Şanlıurfa Otoyolunun Birecik Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-11-30T23:22:48.596889"
+                "updated_at": "2026-12-01T11:59:23.102685"
             }
         },
         {
@@ -23,50 +23,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    41.55996,
-                    37.346344
+                    34.8388473,
+                    37.1966606
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Menemen-Aliağa-Çandarlı Otoyolunun 0-3.km.leri arası Çanakkale istikameti (O33/03-003 ile O33/A1-1-000 KKN arasında) 06-11.2026-31.12.2026 tarihlerinde emniyet şeridi ile sağ şeritler trafiğe kapatılacak olup ulaşım orta sol şeritten sağlanacaktır.",
-                "extracted_keyword": "Çandarlı Otoyolu",
+                "description": "Niğde-Pozantı Otoyolun Pozantı bağlantısı 2-3.km.leri arasında köprü genleşme derzi onarım çalışması nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Pozantı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T23:22:48.681455"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    34.8168699,
-                    37.200189
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Mersin-Çeşmeli Otolunun 0-1.km.leri arasında üstyapı onarım çalışmaları nedeniyle trafik kontrollü olarak verilmektedir. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Mersin Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-30T23:22:48.792636"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    31.121213,
-                    40.51894
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Konya-Karapınar yolunun 10-11.km.leri arası Karapınar Giriş Kavşağında sağ platformda ayrılım ve katılım şeritlerinin yapımı nedeniyle, sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Karapınar Giriş Kavşağı",
-                "category": "road_work",
-                "updated_at": "2026-11-30T23:22:48.873526"
+                "updated_at": "2026-12-01T11:59:23.175877"
             }
         },
         {
@@ -80,10 +46,10 @@
             },
             "properties": {
                 "source": "KGM",
-                "description": "Ankara-Kırıkkale yolunda DDY Köprüsünün yaklaşım dolgularının iyileştirme çalışmalar nedeniyle 0+000-1+100 km. arası Ankara - Kırıkkale istikameti trafiğe kapatılarak, ulaşım servis yolundan kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Kırıkkale yolunda DDY Köprüsü",
+                "description": "Ankara-Kırıkkale yolunun 35-38.km.leri arasında DDY Köprüsünün yaklaşım dolgularının iyileştirme çalışmaları nedeniyle Ankara-Kırıkkale istikameti trafiğe kapatılarak ulaşım servis yolundan kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "DDY Köprüsü",
                 "category": "road_work",
-                "updated_at": "2026-11-30T23:22:48.951816"
+                "updated_at": "2026-12-01T11:59:23.241111"
             }
         },
         {
@@ -91,16 +57,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    37.414667,
-                    40.7049819
+                    32.8146952,
+                    39.717624
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Fatsa-Ordu-Piraziz yolunun 46-48 km.leri arasında Ordu yönündeki yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Fatsa Yolu",
+                "description": "Konya-Afyonkarahisar yolunun 1-4.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Konya Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T23:22:49.065162"
+                "updated_at": "2026-12-01T11:59:23.306104"
             }
         },
         {
@@ -108,50 +74,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    29.541161,
-                    39.129055
+                    34.7068657,
+                    37.9797563
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Malatya-Elazığ yolunun 62-63.km.leri arasında bulunan Tohma Köprüsünde sanat yapıları çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Tohma Köprüsü",
+                "description": "Kayseri-Pınarbaşı yolunun 44-48.km.leri arasında yol yapım çalışması nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Kayseri Yolu",
                 "category": "road_work",
-                "updated_at": "2026-11-30T23:22:49.146385"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.3831778,
-                    36.6368002
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Seydikemer-Söğüt yolunun 0-9.km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Seydikemer Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-30T23:22:49.222242"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    26.6442108,
-                    39.5556753
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Çanakkale-Ezine-Ayvacık yolunun 20-24.km.leri arasında yol yapım çalışmaları nedeniyle bölünmüş yolun Çanakkale-Ezine istikameti trafiğe kapatılmış olup, ulaşım Ezine-Çanakkale istikametinden çift yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Çanakkale Yolu",
-                "category": "road_work",
-                "updated_at": "2026-11-30T23:22:49.288946"
+                "updated_at": "2026-12-01T11:59:23.367385"
             }
         }
     ]
