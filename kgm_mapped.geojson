@@ -6,16 +6,33 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    31.227336,
+                    40.554305
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Ankara-Kırıkkale-Delice Otoyolu yapım çalışmaları nedeniyle Ankara-Kırıkkale yolunun Kırıkkale-Ankara istikametinde 4 -5. km.ler arası trafiğe kapatılarak ulaşım Ankara-Kırıkkale istikametinden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Delice Otoyolu",
+                "category": "road_work",
+                "updated_at": "2026-12-05T15:54:59.402370"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     27.3067706,
                     38.1922612
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "İzmir-Aydın Otoyolunun 13-14.km.leri arasında 5.12.2026 tarihinde Torbalı Köprüsü Aydın İstikameti köprü derzlerinin yenileme çalışmaları olacağından dolayı sağ ve emniyet şeridi trafiğe kapatılacak olup ulaşım sol ve orta şeritten sağlanacaktır.",
+                "description": "İzmir-Aydın Otoyolu O-31/04 0-  2. km.leri arasında   Belevi viyadüğü İzmir İstikameti  köprü derzlerinin yenileme çalışmaları olacağından dolayı sağ ve emniyet şeridi trafiğe kapatılacak olup trafik akışı sol ve orta şeritten sağlanmaktadır.",
                 "extracted_keyword": "Aydın Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:37.574558"
+                "updated_at": "2026-12-05T15:54:59.554835"
             }
         },
         {
@@ -23,16 +40,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    31.7014031,
-                    36.644856
+                    36.7680422,
+                    37.1998598
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Mersin-Çeşmeli Otolunun 0-1.km.leri arasında  03.11.206 tarihi itibariyle üstyapı onarım çalışmaları nedeniyle trafik kontrollü olarak verilmektedir. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Mersin Yolu",
+                "description": "Nurdağı-Gaziantep yolunun 47-48.km.leri arasında  yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Nurdağı Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:37.739222"
+                "updated_at": "2026-12-05T15:54:59.692945"
             }
         },
         {
@@ -40,16 +57,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    32.3196065,
-                    40.6920191
+                    30.0294263,
+                    37.6385967
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Kızılcahamam-Kahramankazan-Ankara yolunun 17-19.km.leri  arasında 13.11.2026 tarihinden itibarenyol yapım çalışmaları nedeniyle bu kesimde Ankara-Kahramankazan-Kızılcahamam istikameti trafiğe kapatılarak ulaşım Kızılcahamam-Kahramankazan-Ankara istikametinden iki yönlü (gidiş-geliş) olarak sağlanmaktadır.",
-                "extracted_keyword": "Kızılcahamam Yolu",
+                "description": "Kumluca-Kemer-Antalya yolunun 87-88.km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretlemelerine dikkat etmesi gerekmektedir.",
+                "extracted_keyword": "Kumluca Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:37.833875"
+                "updated_at": "2026-12-05T15:54:59.842242"
             }
         },
         {
@@ -57,16 +74,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    29.2742258,
-                    40.612268
+                    41.2745012,
+                    39.9611832
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Bursa-Bilecik yolunun 17-34.km.leri arasında 24.11.2026 tarihi itibariyle aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Bursa Yolu",
+                "description": "Kayseri Kuzey Çevre yolunun 33-37.km.leri arasında yol yapım çalışması olduğundan şerit daraltılması yapılmaktadır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Kayseri Kuzey Çevre yolunun 33 Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:37.933585"
+                "updated_at": "2026-12-05T15:55:00.053960"
             }
         },
         {
@@ -74,16 +91,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    37.411456,
-                    40.705082
+                    28.1528893,
+                    41.1000016
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Fatsa-Ordu-Piraziz yolunun 46-48 km.leri arasında Ordu yönündeki yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Fatsa Yolu",
+                "description": "Kınalı-Malkara yolunun 53-55.km.leri arasında  16.11.2026 tarihinden itibaren  alt geçit ayak imalatı çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Kınalı Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:38.044717"
+                "updated_at": "2026-12-05T15:55:00.224613"
             }
         },
         {
@@ -91,16 +108,67 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    40.3646803,
-                    41.0150218
+                    29.0979401,
+                    39.6685876
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Rize-Artvin İl Sınırı-Arhavi yolunun 0. km. sinde yapılmakta olan  aç-kapa tüneli yapım çalışması nedeniyle bölünmüş yolun her iki yönünde ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Rize Yolu",
+                "description": "Dursunbey-Harmancık yolunun 5-6.km.leri arasında 20.10.2026 tarihinden itibaren yol yapım çalışmaları nedeniyle trafik akışı kontrollü sağlanmaktadır.",
+                "extracted_keyword": "Dursunbey Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-05T06:33:38.157982"
+                "updated_at": "2026-12-05T15:55:00.372146"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    33.7208371,
+                    41.8420747
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "İnebolu-Kastamonu yolunun 26-28.km.leri arasında 13.05.2026 tarihinden itibaren yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "İnebolu Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-05T15:55:00.514358"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    35.61902,
+                    38.7846891
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Sivas-Kangal-Gürün Ayr. yolunun 0-1.km.leri arasında 23.10.2026 tarihinden itibaren D.D.Y. Üst Geçit 2 köprüsünün bakım ve onarım çalışmaları yapılacaktır.  Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Sivas Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-05T15:55:00.688641"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    31.121213,
+                    40.51894
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Konya-Karapınar yolunun 10-11.km.leri arası Karapınar Giriş Kavşağında  01.11.206 tarihinden itibaren sağ platformda ayrılım ve katılım şeritlerinin yapımı nedeniyle, sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Karapınar Giriş Kavşağı",
+                "category": "road_work",
+                "updated_at": "2026-12-05T15:55:00.866614"
             }
         }
     ]
