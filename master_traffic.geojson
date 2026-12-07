@@ -12,7 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791181"
+                "updated_at": "2026-12-07T02:14:39.630548"
             }
         },
         {
@@ -26,7 +26,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791211"
+                "updated_at": "2026-12-07T02:14:39.630670"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791216"
+                "updated_at": "2026-12-07T02:14:39.630673"
             }
         },
         {
@@ -54,7 +54,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791220"
+                "updated_at": "2026-12-07T02:14:39.630675"
             }
         },
         {
@@ -68,7 +68,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791224"
+                "updated_at": "2026-12-07T02:14:39.630676"
             }
         },
         {
@@ -82,21 +82,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791227"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5234326074,
-                    39.7903012061
-                ]
-            },
-            "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791230"
+                "updated_at": "2026-12-07T02:14:39.630678"
             }
         },
         {
@@ -110,7 +96,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791234"
+                "updated_at": "2026-12-07T02:14:39.630680"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5234326074,
+                    39.7903012061
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-07T02:14:39.630681"
             }
         },
         {
@@ -124,7 +124,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791237"
+                "updated_at": "2026-12-07T02:14:39.630683"
             }
         },
         {
@@ -138,35 +138,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-06T20:52:59.791249"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5514844904,
-                    39.7779321722
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-06T20:52:59.791252"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5606428931,
-                    39.7353762647
-                ]
-            },
-            "properties": {
-                "category_code": 9,
-                "updated_at": "2026-12-06T20:52:59.791256"
+                "updated_at": "2026-12-07T02:14:39.630684"
             }
         },
         {
@@ -183,7 +155,7 @@
                 "description": "İzmir-Aydın Otoyolunun Torbalı Köprüsü Aydın istikametinde köprü derzlerinin yenileme çalışmaları nedeniyle sağ ve emniyet şeridi trafiğe kapatılarak ulaşım sol ve orta şeritten sağlanmaktadır.",
                 "extracted_keyword": "Aydın Otoyolunun Torbalı Köprüsü",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:01.906373"
+                "updated_at": "2026-12-07T02:14:41.511127"
             }
         },
         {
@@ -200,7 +172,7 @@
                 "description": "Niğde-Pozantı Otoyolunun Pozantı bağlantısı 2-3.km.leri arasında köprü genleşme derzi onarım çalışması nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Pozantı Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.036887"
+                "updated_at": "2026-12-07T02:14:41.710165"
             }
         },
         {
@@ -217,7 +189,7 @@
                 "description": "Ankara-Konya yolunun 56-59.km.leri (Karahamzalı) arasında yol yapım çalışmaları nedeniyle Konya-Ankara istikameti trafiğe kapatılarak ulaşım diğer istikametten iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Ankara Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.171340"
+                "updated_at": "2026-12-07T02:14:41.892123"
             }
         },
         {
@@ -234,7 +206,7 @@
                 "description": "Nurdağı-Gaziantep yolunun 27-31.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Nurdağı Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.292121"
+                "updated_at": "2026-12-07T02:14:42.044091"
             }
         },
         {
@@ -251,7 +223,7 @@
                 "description": "Aksaray-Nevşehir yolunun 29-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Aksaray Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.443728"
+                "updated_at": "2026-12-07T02:14:42.337716"
             }
         },
         {
@@ -268,7 +240,7 @@
                 "description": "Çanakkale-Ezine-Ayvacık yolunun 20-24.km.leri arasında yol yapım çalışmaları nedeniyle Çanakkale-Ezine istikameti trafiğe kapatılarak ulaşım diğer istikametten iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Çanakkale Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.589340"
+                "updated_at": "2026-12-07T02:14:42.501583"
             }
         },
         {
@@ -285,7 +257,41 @@
                 "description": "Antalya-Alanya-Gazipaşa yolunun 38-44.km.leri arasında asfalt yenileme çalışmaları nedeniyle Alanya-Antalya istikameti (Alanya Tünelleri) trafiğe kapatılarak ulaşım diğer istikametten iki yönlü ve kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Antalya Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:02.724251"
+                "updated_at": "2026-12-07T02:14:42.705413"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    32.6186551,
+                    41.8245172
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Kurucaşile-Cide yolunun 10-11.km.leri arasında meydana gelen heyelan nedeniyle ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Kurucaşile Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-07T02:14:42.941823"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    38.3301362,
+                    37.0564978
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Şanlıurfa-Akçakale yolunun 33-39.km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Şanlıurfa Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-07T02:14:43.090661"
             }
         },
         {
@@ -302,7 +308,7 @@
                 "description": "İyidere-Rize-Pazar yolunun 0-62.km.leri arasındaki muhtelif kesimlerde trafik baş üstü levhası montaj çalışması nedeniyle her iki yönde ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "İyidere Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-06T20:53:03.054188"
+                "updated_at": "2026-12-07T02:14:43.362696"
             }
         }
     ]
