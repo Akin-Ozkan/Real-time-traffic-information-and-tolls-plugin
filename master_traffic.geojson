@@ -6,13 +6,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4419350276,
-                    39.8020640598
+                    30.4346635589,
+                    39.8106055059
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161951"
+                "updated_at": "2026-12-08T11:24:20.480535"
             }
         },
         {
@@ -26,7 +26,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161964"
+                "updated_at": "2026-12-08T11:24:20.480549"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4419350276,
+                    39.8020640598
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-08T11:24:20.480552"
             }
         },
         {
@@ -40,7 +54,63 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161967"
+                "updated_at": "2026-12-08T11:24:20.480554"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4811891565,
+                    39.7904580986
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480556"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5166010211,
+                    39.7722834971
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480563"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5234326074,
+                    39.7903012061
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-08T11:24:20.480565"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5225635717,
+                    39.7903495105
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-08T11:24:20.480567"
             }
         },
         {
@@ -54,7 +124,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161969"
+                "updated_at": "2026-12-08T11:24:20.480569"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5264447281,
+                    39.7737975434
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480571"
             }
         },
         {
@@ -68,7 +152,35 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161970"
+                "updated_at": "2026-12-08T11:24:20.480573"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5591770659,
+                    39.7629721727
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480575"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5693654368,
+                    39.751238852
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480577"
             }
         },
         {
@@ -82,7 +194,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-08T00:49:05.161975"
+                "updated_at": "2026-12-08T11:24:20.480579"
             }
         },
         {
@@ -90,16 +202,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    27.3223391,
-                    38.1538967
+                    30.623842443,
+                    39.7341062517
                 ]
             },
             "properties": {
-                "source": "KGM",
-                "description": "İzmir-Aydın Otoyolunun Torbalı Köprüsü Aydın istikametinde köprü derzlerinin yenileme çalışmaları nedeniyle sağ ve emniyet şeridi trafiğe kapatılarak ulaşım sol ve orta şeritten sağlanmaktadır.",
-                "extracted_keyword": "Aydın Otoyolunun Torbalı Köprüsü",
-                "category": "road_work",
-                "updated_at": "2026-12-08T00:49:06.891691"
+                "category_code": 6,
+                "updated_at": "2026-12-08T11:24:20.480581"
             }
         },
         {
@@ -107,16 +216,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    34.8388473,
-                    37.1966606
+                    28.284387,
+                    41.1362964
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Niğde-Pozantı Otoyolunun Pozantı bağlantısı 2-3.km.leri arasında köprü genleşme derzi onarım çalışması nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Pozantı Otoyolu",
+                "description": "O-4 tem Otoyolu İzmit Doğu ücret toplama istasyonunun serbest geçiş sistemine dönüştürme çalışmaları yapılacaktır.Yapılacak çalışmalar nedeni ile İzmit Doğu gişelerinden Otoyola giriş ve çıkışlar servis yollarından kontrollü olarak sağlanacaktır.Çalışmalar 08.12.2026 Salı günü başlayacak olup 24 saat esasa göre yürütülecektir.",
+                "extracted_keyword": "O-4 tem Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-08T00:49:06.966613"
+                "updated_at": "2026-12-08T11:24:22.219366"
             }
         },
         {
@@ -124,16 +233,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    34.904066,
-                    40.491984
+                    27.0910921,
+                    38.4898759
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Ankara-Konya yolunun 56-59.km.leri (Karahamzalı) arasında yol yapım çalışmaları nedeniyle Konya-Ankara istikameti trafiğe kapatılarak ulaşım diğer istikametten iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Ankara Yolu",
+                "description": "İzmir Çevre Otoyolu Balçova Viyadüğünde Çeşme istikametinde 04-12-2026 tarihinde yol çalışması yapılacağından dolayı sol ve orta şerit araç trafiğine kapatılacaktır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir",
+                "extracted_keyword": "İzmir Çevre Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.033213"
+                "updated_at": "2026-12-08T11:24:22.300512"
             }
         },
         {
@@ -141,16 +250,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    36.7680422,
-                    37.1998598
+                    31.7014031,
+                    36.644856
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Nurdağı-Gaziantep yolunun 27-31.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Nurdağı Yolu",
+                "description": "Mersin-Çeşmeli Otolunun 0-1.km.leri arasında 03.11.206 tarihi itibariyle üstyapı onarım çalışmaları nedeniyle trafik kontrollü olarak verilmektedir. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Mersin Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.084201"
+                "updated_at": "2026-12-08T11:24:22.484223"
             }
         },
         {
@@ -158,67 +267,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    33.4713437,
-                    38.9930549
+                    31.42247,
+                    41.27855
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Aksaray-Nevşehir yolunun 29-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Aksaray Yolu",
+                "description": "Konya-Ereğli Çevre yolunun 11-13.km.leri arasında 26.10.2026 tarihinden itibaren Ereğli Kavşağında yol yapım çalışmaları nedeniyle kavşak kolları trafiğe kapatılmıştır. Bu yolu kullanacak sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Ereğli Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.160627"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    26.6442108,
-                    39.5556753
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Çanakkale-Ezine-Ayvacık yolunun 20-24.km.leri arasında yol yapım çalışmaları nedeniyle Çanakkale-Ezine istikameti trafiğe kapatılarak ulaşım diğer istikametten iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Çanakkale Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.221389"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    31.908498,
-                    36.571266
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Antalya-Alanya-Gazipaşa yolunun 38-44.km.leri arasında asfalt yenileme çalışmaları nedeniyle Alanya-Antalya istikameti (Alanya Tünelleri) trafiğe kapatılarak ulaşım diğer istikametten iki yönlü ve kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Antalya Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.283443"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    32.6186551,
-                    41.8245172
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Kurucaşile-Cide yolunun 10-11.km.leri arasında meydana gelen heyelan nedeniyle ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Kurucaşile Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-08T00:49:07.343563"
+                "updated_at": "2026-12-08T11:24:22.565617"
             }
         }
     ]
