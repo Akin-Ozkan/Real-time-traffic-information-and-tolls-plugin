@@ -6,16 +6,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    27.3067706,
-                    38.1922612
+                    27.1358336,
+                    38.3583829
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "İzmir-Aydın Otoyolu O-31/02 13-14.km.leri arasında  Torbalı Köprüsü Aydın İstikameti köprü derzlerinin yenileme çalışmaları olacağından dolayı sağ ve emniyet şeridi trafiğe kapatılacak olup trafik akışı sol ve orta şeritten sağlanmaktadır.",
-                "extracted_keyword": "Aydın Otoyolu",
+                "description": "Aydın-Denizli otoyolunun O-31/09 K.K. No'lu 15-18.km.leri ile O-31/10 K.K. No'lu 0-2.km.leri arasında 26.11.2026 tarihinden itibaren üst yapı onarım çalışmaları nedeniyle Aydın istikameti araç trafiğine kapatılacak olup ulaşım Denizli istikametinden iki yönlü olarak sağlanmaktadır. Ayrıca; çalışmalar süresince Dalama-Köşk devlet yolu üzerinden otoyola sağlanan tüm girişler ile Aydın istikameti çıkış gişeleri geçici olarak araç trafiğine kapatılacaktır.",
+                "extracted_keyword": "Aydın Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-09T07:05:35.388426"
+                "updated_at": "2026-12-09T22:22:00.854889"
             }
         },
         {
@@ -23,16 +23,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    32.91501,
-                    39.5197037
+                    37.2193692,
+                    36.7212829
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Ankara-Niğde Otoyolu, Pozantı Kavşağı İncek İstikameti  üst yapı çalışması nedeniyle Sağ  Şerit Kapatılarak Trafik Kontrollü Olarak Diğer Şeritten Verilmektedir.",
-                "extracted_keyword": "Niğde Otoyolu",
+                "description": "Tarsus-Adana-Gaziantep Otoyolunda Gaziantep Organize Sanayi Bölgesi Kavşağında yapılan çalışmalar nedeniyle trafik kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Gaziantep Otoyolunda Gaziantep Organize Sanayi Bölgesi Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-09T07:05:35.453564"
+                "updated_at": "2026-12-09T22:22:01.142806"
             }
         },
         {
@@ -40,16 +40,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    38.799061,
-                    37.2656932
+                    31.121213,
+                    40.51894
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Adana-Şanlıurfa Otoyolunun 6-10.km.leri arasında (Güney taşıma Şanlıurfa  yönü) yapılacak üst yapı onarım çalışmaları nedeniyle 2 şerit trafiğe kapatılacak olup, ulaşım sol şeritten aynı istikamette kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Şanlıurfa Otoyolu",
+                "description": "Konya-Karapınar yolunun 10-11.km.leri arası Karapınar Giriş Kavşağında 01.11.206 tarihinden itibaren sağ platformda ayrılım ve katılım şeritlerinin yapımı nedeniyle, sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Karapınar Giriş Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-09T07:05:35.532897"
+                "updated_at": "2026-12-09T22:22:01.266639"
             }
         },
         {
@@ -57,16 +57,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.3189615,
-                    40.7367379
+                    29.5595991,
+                    40.8918659
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Sakarya-Bilecik yolunun 18-21.km.leri arasında üst yapı yenileme çalışmaları nedeniyle Bilecik-Sakarya istikameti trafiğe kapatılarak ulaşım Sakarya-Bilecik istikametinden iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Sakarya Yolu",
+                "description": "Samsun-Ordu yolunun 31-32.km.leri arasında 10.11.2026 tarihinden itibaren Stadyum-Liman Kavşağında Samsun istikametinde yan yol trafiğe kapatılmış olup, ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Liman Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-09T07:05:35.609323"
+                "updated_at": "2026-12-09T22:22:01.384995"
             }
         },
         {
@@ -74,16 +74,33 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    34.36183,
-                    40.81799
+                    35.5516071,
+                    38.7481263
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Tosya-İskilip yolunun 18-22.km.leri arasında 24.11.2026 tarihi itibariyle ÇOMU Köprüsü yapım çalışmaları nedeniyle ulaşım trafiğe kapatılmış olup, ulaşım köy grup yollarından sağlanmaktadır.",
-                "extracted_keyword": "ÇOMU Köprüsü",
+                "description": "Malatya-Elazığ yolunun 69-70.km.leri arasında 19.10.2026 tarihinden itibaren Handere-3 Köprüsünde sanat yapıları çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Malatya Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-09T07:05:35.690904"
+                "updated_at": "2026-12-09T22:22:01.509410"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    38.9084684,
+                    36.9367027
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Şanlıurfa-Akçakale  yolunun 33-39.km.leri arası kesimde yol yapım çalışmaları nedeniyle trafik tek şeritten çift yönlü verilmektedir.",
+                "extracted_keyword": "Şanlıurfa Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-09T22:22:01.638932"
             }
         }
     ]
