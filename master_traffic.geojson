@@ -12,7 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381291"
+                "updated_at": "2026-12-16T09:50:35.761471"
             }
         },
         {
@@ -26,7 +26,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381309"
+                "updated_at": "2026-12-16T09:50:35.761487"
             }
         },
         {
@@ -40,7 +40,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381312"
+                "updated_at": "2026-12-16T09:50:35.761491"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.453502054,
+                    39.8173378514
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-16T09:50:35.761493"
             }
         },
         {
@@ -54,7 +68,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381315"
+                "updated_at": "2026-12-16T09:50:35.761495"
             }
         },
         {
@@ -62,13 +76,41 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.516626502,
-                    39.7794261897
+                    30.4941764126,
+                    39.7699298369
                 ]
             },
             "properties": {
                 "category_code": 6,
-                "updated_at": "2026-12-15T22:09:20.381317"
+                "updated_at": "2026-12-16T09:50:35.761497"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5136707077,
+                    39.7675064505
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-16T09:50:35.761500"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5189653883,
+                    39.7743648351
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-16T09:50:35.761511"
             }
         },
         {
@@ -82,7 +124,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381319"
+                "updated_at": "2026-12-16T09:50:35.761514"
             }
         },
         {
@@ -96,7 +138,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381321"
+                "updated_at": "2026-12-16T09:50:35.761517"
             }
         },
         {
@@ -104,13 +146,27 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5307094405,
-                    39.7665864239
+                    30.534553046,
+                    39.7489067058
                 ]
             },
             "properties": {
                 "category_code": 6,
-                "updated_at": "2026-12-15T22:09:20.381323"
+                "updated_at": "2026-12-16T09:50:35.761520"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5538689742,
+                    39.7627388016
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-16T09:50:35.761522"
             }
         },
         {
@@ -124,7 +180,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-15T22:09:20.381325"
+                "updated_at": "2026-12-16T09:50:35.761524"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.6200350473,
+                    39.7373838856
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-16T09:50:35.761526"
             }
         },
         {
@@ -141,7 +211,7 @@
                 "description": "TEM Otoyolu Gaziosmanpaşa Kavşağı mevkiinde, Otoyol bağlantı kolu üzerinde asfalt çalışması yapılacaktır. Çalışmalar 11.12.2026 (Perşembe'yi Cuma'ya bağlayan gece) tarihinde 01:00 - 16:00 saatleri arasında planlanmıştır. Çalışma kapsamında; TEM Otoyolu Gaziosmanpaşa Kavşağı'nda, Edirne yönünde, otoyola bağlantı kolu trafiğe kapatılacaktır.",
                 "extracted_keyword": "TEM Otoyolu Gaziosmanpaşa Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-15T22:09:36.207382"
+                "updated_at": "2026-12-16T09:50:51.468013"
             }
         },
         {
@@ -158,7 +228,7 @@
                 "description": "TAG Otoyolunun 6-7.km.leri arasındaki Karaisalı Kavşağı Mevkiinde üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "TAG Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-15T22:09:36.392124"
+                "updated_at": "2026-12-16T09:50:51.573994"
             }
         },
         {
@@ -175,7 +245,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu Yapım Çalışmaları nedeniyle Kırıkkale-Kırşehir Devlet Yolunun 10-11.kilometresinde Kırıkkale istikametinde trafik kapatılarak servis yolundan 2 şerit olarak verilmektedir.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-15T22:09:36.625972"
+                "updated_at": "2026-12-16T09:50:51.648571"
             }
         },
         {
@@ -192,7 +262,7 @@
                 "description": "Balıkesir-Dursunbey yolunun 15-18.km.leri arasında yol yapım çalışmaları nedeniyle trafik akışı kontrollü şekilde sağlanmaktadır.",
                 "extracted_keyword": "Balıkesir Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-15T22:09:36.816909"
+                "updated_at": "2026-12-16T09:50:51.725868"
             }
         },
         {
@@ -209,75 +279,7 @@
                 "description": "Havza-Vezirköprü yolunun 28-33.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım eski Havza-Vezirköprü servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Havza Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-15T22:09:36.992282"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.3831778,
-                    36.6368002
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Seydikemer-Kaş yolunun 43-44 km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Seydikemer Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-15T22:09:37.190699"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    34.9481733,
-                    39.9297819
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Alaca-Zile yolunun 28-32.km.leri arasında yol yapım çalışması olduğundan ulaşım bölünmüş yolun bir bölümünde iki yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Alaca Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-15T22:09:37.382492"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.2742258,
-                    40.612268
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Bursa-Bilecik yolunun 17-34.km.leri arasında aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Bursa Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-15T22:09:37.562402"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    33.7811481,
-                    41.3905826
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Karabük-Eskipazar yolunun 0-4.km.leri arasında  10.08.2026 tarihinden itibaren üstyapı yenileme çalışması nedeniyle Ankara istikameti trafiğe kapatılmıştır. Ulaşım bölünmüş yolun diğer tarafından çift yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Karabük Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-15T22:09:37.756109"
+                "updated_at": "2026-12-16T09:50:51.787421"
             }
         }
     ]
