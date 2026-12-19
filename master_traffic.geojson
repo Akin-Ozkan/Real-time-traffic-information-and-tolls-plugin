@@ -12,7 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399508"
+                "updated_at": "2026-12-19T07:44:54.564086"
             }
         },
         {
@@ -26,7 +26,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399527"
+                "updated_at": "2026-12-19T07:44:54.564098"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399529"
+                "updated_at": "2026-12-19T07:44:54.564101"
             }
         },
         {
@@ -54,7 +54,35 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399531"
+                "updated_at": "2026-12-19T07:44:54.564104"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5045029173,
+                    39.7630620545
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-19T07:44:54.564106"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.522503222,
+                    39.7993684387
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-19T07:44:54.564108"
             }
         },
         {
@@ -68,7 +96,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399532"
+                "updated_at": "2026-12-19T07:44:54.564110"
             }
         },
         {
@@ -76,13 +104,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5317568431,
-                    39.7215964402
+                    30.5404351304,
+                    39.7394452022
                 ]
             },
             "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399533"
+                "category_code": 6,
+                "updated_at": "2026-12-19T07:44:54.564116"
             }
         },
         {
@@ -90,13 +118,69 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5524997065,
-                    39.7369520977
+                    30.5566665182,
+                    39.7355318643
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-19T07:44:54.564118"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5574805687,
+                    39.7741972121
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399534"
+                "updated_at": "2026-12-19T07:44:54.564120"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5577259908,
+                    39.773835101
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-19T07:44:54.564122"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5582905958,
+                    39.7614620764
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-19T07:44:54.564124"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5591167162,
+                    39.7720850104
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-19T07:44:54.564125"
             }
         },
         {
@@ -110,7 +194,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-19T01:59:26.399535"
+                "updated_at": "2026-12-19T07:44:54.564127"
             }
         },
         {
@@ -127,7 +211,7 @@
                 "description": "TEM Otoyolu Gaziosmanpaşa Kavşağı mevkiinde, Otoyol bağlantı kolu üzerinde asfalt çalışması yapılacaktır. Çalışmalar 11.12.2026 (Perşembe'yi Cuma'ya bağlayan gece) tarihinde 01:00 - 16:00 saatleri arasında planlanmıştır. Çalışma kapsamında; TEM Otoyolu Gaziosmanpaşa Kavşağı'nda, Edirne yönünde, otoyola bağlantı kolu trafiğe kapatılacaktır.",
                 "extracted_keyword": "TEM Otoyolu Gaziosmanpaşa Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-19T01:59:41.942480"
+                "updated_at": "2026-12-19T07:45:10.266360"
             }
         },
         {
@@ -144,7 +228,7 @@
                 "description": "TAG Otoyolunun 6-7.km.leri arasındaki Karaisalı Kavşağı Mevkiinde üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "TAG Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-19T01:59:42.036297"
+                "updated_at": "2026-12-19T07:45:10.348370"
             }
         },
         {
@@ -161,7 +245,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu Yapım Çalışmaları nedeniyle Kırıkkale-Kırşehir Devlet Yolunun 10-11.kilometresinde Kırıkkale istikametinde trafik kapatılarak servis yolundan 2 şerit olarak verilmektedir.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-19T01:59:42.143785"
+                "updated_at": "2026-12-19T07:45:10.410854"
             }
         },
         {
@@ -178,7 +262,7 @@
                 "description": "Balıkesir-Dursunbey yolunun 15-18.km.leri arasında yol yapım çalışmaları nedeniyle trafik akışı kontrollü şekilde sağlanmaktadır.",
                 "extracted_keyword": "Balıkesir Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-19T01:59:42.272202"
+                "updated_at": "2026-12-19T07:45:10.483334"
             }
         },
         {
@@ -195,24 +279,7 @@
                 "description": "Havza-Vezirköprü yolunun 28-33.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım eski Havza-Vezirköprü servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Havza Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-19T01:59:42.345832"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.3831778,
-                    36.6368002
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Seydikemer-Kaş yolunun 43-44 km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Seydikemer Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-19T01:59:42.423927"
+                "updated_at": "2026-12-19T07:45:10.610003"
             }
         }
     ]
