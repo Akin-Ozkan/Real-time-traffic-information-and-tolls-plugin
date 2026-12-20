@@ -12,7 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546282"
+                "updated_at": "2026-12-20T19:06:55.831291"
             }
         },
         {
@@ -26,7 +26,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546302"
+                "updated_at": "2026-12-20T19:06:55.831306"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546305"
+                "updated_at": "2026-12-20T19:06:55.831308"
             }
         },
         {
@@ -54,7 +54,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546307"
+                "updated_at": "2026-12-20T19:06:55.831310"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4399488518,
+                    39.7970456506
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-20T19:06:55.831312"
             }
         },
         {
@@ -68,7 +82,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546308"
+                "updated_at": "2026-12-20T19:06:55.831313"
             }
         },
         {
@@ -76,195 +90,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4793008814,
-                    39.771048309
+                    30.5119433651,
+                    39.7850293199
                 ]
             },
             "properties": {
                 "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546310"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4776821682,
-                    39.7691962263
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546315"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4858669291,
-                    39.7692538872
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546317"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4907244096,
-                    39.757021672
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546318"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4937056849,
-                    39.7532183014
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546320"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.4965836952,
-                    39.749232537
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546322"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5024751673,
-                    39.7606654884
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546323"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5064595888,
-                    39.780566151
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546325"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5084283302,
-                    39.7782111636
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546326"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5053062389,
-                    39.7858434032
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546328"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5093174825,
-                    39.7815397765
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546329"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5088172505,
-                    39.786487114
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546333"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5082928786,
-                    39.7793256362
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546334"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.511865581,
-                    39.7779496293
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546336"
+                "updated_at": "2026-12-20T19:06:55.831314"
             }
         },
         {
@@ -278,7 +110,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546338"
+                "updated_at": "2026-12-20T19:06:55.831316"
             }
         },
         {
@@ -286,41 +118,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5311198185,
-                    39.7902180581
+                    30.5454589079,
+                    39.7858044995
                 ]
             },
             "properties": {
                 "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546339"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5404284248,
-                    39.7404818637
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546341"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5584582338,
-                    39.7343181263
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T14:54:21.546342"
+                "updated_at": "2026-12-20T19:06:55.831317"
             }
         },
         {
@@ -334,7 +138,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T14:54:21.546344"
+                "updated_at": "2026-12-20T19:06:55.831318"
             }
         },
         {
@@ -351,7 +155,7 @@
                 "description": "TEM Otoyolu Gaziosmanpaşa Kavşağı mevkiinde, Otoyol bağlantı kolu üzerinde asfalt çalışması yapılacaktır. Çalışmalar 11.12.2026 (Perşembe'yi Cuma'ya bağlayan gece) tarihinde 01:00 - 16:00 saatleri arasında planlanmıştır. Çalışma kapsamında; TEM Otoyolu Gaziosmanpaşa Kavşağı'nda, Edirne yönünde, otoyola bağlantı kolu trafiğe kapatılacaktır.",
                 "extracted_keyword": "TEM Otoyolu Gaziosmanpaşa Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:37.271648"
+                "updated_at": "2026-12-20T19:07:11.888981"
             }
         },
         {
@@ -368,7 +172,7 @@
                 "description": "TAG Otoyolunun 6-7.km.leri arasındaki Karaisalı Kavşağı Mevkiinde üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "TAG Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:37.413308"
+                "updated_at": "2026-12-20T19:07:12.016921"
             }
         },
         {
@@ -385,7 +189,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu Yapım Çalışmaları nedeniyle Kırıkkale-Kırşehir Devlet Yolunun 10-11.kilometresinde Kırıkkale istikametinde trafik kapatılarak servis yolundan 2 şerit olarak verilmektedir.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:37.576489"
+                "updated_at": "2026-12-20T19:07:12.144542"
             }
         },
         {
@@ -402,7 +206,7 @@
                 "description": "Balıkesir-Dursunbey yolunun 15-18.km.leri arasında yol yapım çalışmaları nedeniyle trafik akışı kontrollü şekilde sağlanmaktadır.",
                 "extracted_keyword": "Balıkesir Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:37.718574"
+                "updated_at": "2026-12-20T19:07:12.266772"
             }
         },
         {
@@ -419,7 +223,7 @@
                 "description": "Havza-Vezirköprü yolunun 28-33.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım eski Havza-Vezirköprü servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Havza Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:37.870632"
+                "updated_at": "2026-12-20T19:07:12.383243"
             }
         },
         {
@@ -436,7 +240,7 @@
                 "description": "Seydikemer-Kaş yolunun 43-44 km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
                 "extracted_keyword": "Seydikemer Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:38.016685"
+                "updated_at": "2026-12-20T19:07:12.502087"
             }
         },
         {
@@ -453,41 +257,7 @@
                 "description": "Alaca-Zile yolunun 28-32.km.leri arasında yol yapım çalışması olduğundan ulaşım bölünmüş yolun bir bölümünde iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Alaca Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T14:54:38.184676"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.2742258,
-                    40.612268
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Bursa-Bilecik yolunun 17-34.km.leri arasında aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Bursa Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-20T14:54:38.313823"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    33.7811481,
-                    41.3905826
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Karabük-Eskipazar yolunun 0-4.km.leri arasında  10.08.2026 tarihinden itibaren üstyapı yenileme çalışması nedeniyle Ankara istikameti trafiğe kapatılmıştır. Ulaşım bölünmüş yolun diğer tarafından çift yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Karabük Yolu",
-                "category": "road_work",
-                "updated_at": "2026-12-20T14:54:38.474347"
+                "updated_at": "2026-12-20T19:07:12.628692"
             }
         }
     ]
