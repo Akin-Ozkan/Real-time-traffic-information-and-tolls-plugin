@@ -6,13 +6,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4332808802,
-                    39.8097391754
+                    30.4233446369,
+                    39.8290470306
                 ]
             },
             "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514064"
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263559"
             }
         },
         {
@@ -20,13 +20,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4346635589,
-                    39.8106055059
+                    30.4332808802,
+                    39.8097391754
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514078"
+                "updated_at": "2026-12-21T07:41:44.263578"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514082"
+                "updated_at": "2026-12-21T07:41:44.263580"
             }
         },
         {
@@ -54,7 +54,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514084"
+                "updated_at": "2026-12-21T07:41:44.263581"
             }
         },
         {
@@ -68,7 +68,63 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514086"
+                "updated_at": "2026-12-21T07:41:44.263583"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4792941759,
+                    39.7672368866
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263585"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.4904964218,
+                    39.7572845745
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263586"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5161879609,
+                    39.7764435979
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263587"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5227888773,
+                    39.7974010064
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263589"
             }
         },
         {
@@ -82,7 +138,21 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514088"
+                "updated_at": "2026-12-21T07:41:44.263593"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.587949122,
+                    39.7534986173
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-21T07:41:44.263594"
             }
         },
         {
@@ -96,35 +166,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514090"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.6451217482,
-                    39.7353883182
-                ]
-            },
-            "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514091"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.6519291947,
-                    39.7373624219
-                ]
-            },
-            "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-21T01:24:28.514093"
+                "updated_at": "2026-12-21T07:41:44.263595"
             }
         }
     ]
