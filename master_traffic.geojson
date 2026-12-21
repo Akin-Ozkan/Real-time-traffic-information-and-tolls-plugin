@@ -6,13 +6,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4346635589,
-                    39.8106055059
+                    30.4332808802,
+                    39.8097391754
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594161"
+                "updated_at": "2026-12-21T01:24:28.514064"
             }
         },
         {
@@ -20,13 +20,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.4332808802,
-                    39.8097391754
+                    30.4346635589,
+                    39.8106055059
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594177"
+                "updated_at": "2026-12-21T01:24:28.514078"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594179"
+                "updated_at": "2026-12-21T01:24:28.514082"
             }
         },
         {
@@ -54,7 +54,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594181"
+                "updated_at": "2026-12-21T01:24:28.514084"
             }
         },
         {
@@ -68,21 +68,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594183"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.516626502,
-                    39.7794261897
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-20T22:20:10.594184"
+                "updated_at": "2026-12-21T01:24:28.514086"
             }
         },
         {
@@ -96,7 +82,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594185"
+                "updated_at": "2026-12-21T01:24:28.514088"
             }
         },
         {
@@ -110,7 +96,35 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-20T22:20:10.594187"
+                "updated_at": "2026-12-21T01:24:28.514090"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.6451217482,
+                    39.7353883182
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-21T01:24:28.514091"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.6519291947,
+                    39.7373624219
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-21T01:24:28.514093"
             }
         },
         {
@@ -127,7 +141,7 @@
                 "description": "TEM Otoyolu Gaziosmanpaşa Kavşağı mevkiinde, Otoyol bağlantı kolu üzerinde asfalt çalışması yapılacaktır. Çalışmalar 11.12.2026 (Perşembe'yi Cuma'ya bağlayan gece) tarihinde 01:00 - 16:00 saatleri arasında planlanmıştır. Çalışma kapsamında; TEM Otoyolu Gaziosmanpaşa Kavşağı'nda, Edirne yönünde, otoyola bağlantı kolu trafiğe kapatılacaktır.",
                 "extracted_keyword": "TEM Otoyolu Gaziosmanpaşa Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-20T22:20:26.420578"
+                "updated_at": "2026-12-21T01:24:44.134935"
             }
         },
         {
@@ -144,7 +158,7 @@
                 "description": "TAG Otoyolunun 6-7.km.leri arasındaki Karaisalı Kavşağı Mevkiinde üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "TAG Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T22:20:26.499438"
+                "updated_at": "2026-12-21T01:24:44.206011"
             }
         },
         {
@@ -161,7 +175,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu Yapım Çalışmaları nedeniyle Kırıkkale-Kırşehir Devlet Yolunun 10-11.kilometresinde Kırıkkale istikametinde trafik kapatılarak servis yolundan 2 şerit olarak verilmektedir.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T22:20:26.594244"
+                "updated_at": "2026-12-21T01:24:44.270617"
             }
         },
         {
@@ -178,7 +192,7 @@
                 "description": "Balıkesir-Dursunbey yolunun 15-18.km.leri arasında yol yapım çalışmaları nedeniyle trafik akışı kontrollü şekilde sağlanmaktadır.",
                 "extracted_keyword": "Balıkesir Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T22:20:26.685391"
+                "updated_at": "2026-12-21T01:24:44.338315"
             }
         },
         {
@@ -195,7 +209,7 @@
                 "description": "Havza-Vezirköprü yolunun 28-33.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım eski Havza-Vezirköprü servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Havza Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-20T22:20:26.771153"
+                "updated_at": "2026-12-21T01:24:44.389702"
             }
         }
     ]
