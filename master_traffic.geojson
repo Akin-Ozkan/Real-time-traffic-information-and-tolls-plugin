@@ -6,55 +6,27 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    30.4332808802,
+                    39.8097391754
+                ]
+            },
+            "properties": {
+                "category_code": 8,
+                "updated_at": "2026-12-24T21:41:30.113530"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     30.4694853375,
                     39.7913351701
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-24T16:48:42.437437"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5111936877,
-                    39.7873293266
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-24T16:48:42.437452"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5129907677,
-                    39.7949105793
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-24T16:48:42.437455"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.5249721954,
-                    39.7711690393
-                ]
-            },
-            "properties": {
-                "category_code": 6,
-                "updated_at": "2026-12-24T16:48:42.437458"
+                "updated_at": "2026-12-24T21:41:30.113538"
             }
         },
         {
@@ -68,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-24T16:48:42.437459"
+                "updated_at": "2026-12-24T21:41:30.113540"
             }
         },
         {
@@ -82,7 +54,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-24T16:48:42.437466"
+                "updated_at": "2026-12-24T21:41:30.113541"
             }
         },
         {
@@ -96,7 +68,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-24T16:48:42.437468"
+                "updated_at": "2026-12-24T21:41:30.113542"
             }
         },
         {
@@ -113,7 +85,7 @@
                 "description": "TEM Otoyolu Gaziosmanpaşa Kavşağı mevkiinde, Otoyol bağlantı kolu üzerinde asfalt çalışması yapılacaktır. Çalışmalar 11.12.2026 (Perşembe'yi Cuma'ya bağlayan gece) tarihinde 01:00 - 16:00 saatleri arasında planlanmıştır. Çalışma kapsamında; TEM Otoyolu Gaziosmanpaşa Kavşağı'nda, Edirne yönünde, otoyola bağlantı kolu trafiğe kapatılacaktır.",
                 "extracted_keyword": "TEM Otoyolu Gaziosmanpaşa Kavşağı",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:58.466832"
+                "updated_at": "2026-12-24T21:41:45.757649"
             }
         },
         {
@@ -130,7 +102,7 @@
                 "description": "TAG Otoyolunun 6-7.km.leri arasındaki Karaisalı Kavşağı Mevkiinde üstyapı yenileme çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "TAG Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:58.579322"
+                "updated_at": "2026-12-24T21:41:45.937040"
             }
         },
         {
@@ -147,7 +119,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu Yapım Çalışmaları nedeniyle Kırıkkale-Kırşehir Devlet Yolunun 10-11.kilometresinde Kırıkkale istikametinde trafik kapatılarak servis yolundan 2 şerit olarak verilmektedir.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:58.674880"
+                "updated_at": "2026-12-24T21:41:46.095511"
             }
         },
         {
@@ -164,7 +136,7 @@
                 "description": "Balıkesir-Dursunbey yolunun 15-18.km.leri arasında yol yapım çalışmaları nedeniyle trafik akışı kontrollü şekilde sağlanmaktadır.",
                 "extracted_keyword": "Balıkesir Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:58.754142"
+                "updated_at": "2026-12-24T21:41:46.235886"
             }
         },
         {
@@ -181,7 +153,7 @@
                 "description": "Havza-Vezirköprü yolunun 28-33.km.leri arasında üstyapı yenileme çalışmaları nedeniyle ulaşım eski Havza-Vezirköprü servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Havza Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:58.838538"
+                "updated_at": "2026-12-24T21:41:46.366944"
             }
         },
         {
@@ -189,16 +161,33 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    29.2742258,
-                    40.612268
+                    29.3831778,
+                    36.6368002
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Bursa-Bilecik yolunun 17-34.km.leri arasında aydınlatma hattı bakım çalışmaları nedeniyle trafik akışı kontrollü olarak sağlanmaktadır. Sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
-                "extracted_keyword": "Bursa Yolu",
+                "description": "Seydikemer-Kaş yolunun 43-44 km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Seydikemer Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-24T16:48:59.075698"
+                "updated_at": "2026-12-24T21:41:46.501524"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    34.9481733,
+                    39.9297819
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Alaca-Zile yolunun 28-32.km.leri arasında yol yapım çalışması olduğundan ulaşım bölünmüş yolun bir bölümünde iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Alaca Yolu",
+                "category": "road_work",
+                "updated_at": "2026-12-24T21:41:46.634232"
             }
         }
     ]
