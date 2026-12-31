@@ -12,7 +12,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845654"
+                "updated_at": "2026-12-31T10:33:56.752345"
             }
         },
         {
@@ -26,7 +26,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845673"
+                "updated_at": "2026-12-31T10:33:56.752359"
             }
         },
         {
@@ -40,7 +40,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845676"
+                "updated_at": "2026-12-31T10:33:56.752362"
             }
         },
         {
@@ -54,7 +54,77 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845678"
+                "updated_at": "2026-12-31T10:33:56.752363"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5094381819,
+                    39.7858420506
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752365"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5103648851,
+                    39.8000832458
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752366"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.524017329,
+                    39.7729218589
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752368"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.521117861,
+                    39.7704139886
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752369"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5238979707,
+                    39.7746344356
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752370"
             }
         },
         {
@@ -68,7 +138,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845679"
+                "updated_at": "2026-12-31T10:33:56.752372"
             }
         },
         {
@@ -76,13 +146,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.525005723,
-                    39.7751346591
+                    30.5260035048,
+                    39.7752701344
                 ]
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845681"
+                "updated_at": "2026-12-31T10:33:56.752373"
             }
         },
         {
@@ -90,13 +160,55 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.5364547322,
-                    39.706763812
+                    30.5298551569,
+                    39.7730318274
                 ]
             },
             "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845682"
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752374"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5404391537,
+                    39.7397200956
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752375"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.5560871611,
+                    39.7650750539
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752379"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    30.576053525,
+                    39.747396559
+                ]
+            },
+            "properties": {
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752381"
             }
         },
         {
@@ -110,7 +222,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845684"
+                "updated_at": "2026-12-31T10:33:56.752382"
             }
         },
         {
@@ -124,7 +236,7 @@
             },
             "properties": {
                 "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845686"
+                "updated_at": "2026-12-31T10:33:56.752383"
             }
         },
         {
@@ -132,27 +244,13 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    30.6232832024,
-                    39.7453245885
+                    30.6266533981,
+                    39.7387035324
                 ]
             },
             "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845688"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    30.6253793488,
-                    39.7494699493
-                ]
-            },
-            "properties": {
-                "category_code": 8,
-                "updated_at": "2026-12-31T02:59:16.845694"
+                "category_code": 6,
+                "updated_at": "2026-12-31T10:33:56.752385"
             }
         },
         {
@@ -169,7 +267,7 @@
                 "description": "O-4 Tem Otoyolu Körfez Ücret Toplama İstasyonunun Serbest Geçiş Sistemine dönüştürme çalışmaları yapılmaktadır. Çalışmalar nedeni ile Körfez Gişelerinden Otoyola giriş ve çıkışlar, servis yollarından kontrollü olarak sağlanmaktadır. Çalışmalar 23.12.2026 Çarşamba günü başlanmış olup, 24 saat esasına göre yürütülmektedir.",
                 "extracted_keyword": "Tem Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-31T02:59:18.574640"
+                "updated_at": "2026-12-31T10:33:58.061551"
             }
         },
         {
@@ -186,7 +284,7 @@
                 "description": "Aydın-Denizli Otoyolu 0-1 ile 16-17.km.leri arasında yürütülecek olan şev çalışması nedeniyle Denizli istikameti Emniyet ve sağ şeritler trafiğe kapatılmış olup, Trafik akışı orta ve sol şeridinden sağlanmaktadır.",
                 "extracted_keyword": "Denizli Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-31T02:59:18.634279"
+                "updated_at": "2026-12-31T10:33:58.130405"
             }
         },
         {
@@ -203,7 +301,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu yapım çalışmaları nedeniyle Ankara-Samsun Devlet yolu Samsun istikameti taşıt trafiğine kapatılarak trafik Ankara istikametinde 2x2 şeklinde iki yönlü ve kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2026-12-31T02:59:18.696619"
+                "updated_at": "2026-12-31T10:33:58.196537"
             }
         },
         {
@@ -220,7 +318,7 @@
                 "description": "Taşucu-Silifke Yolunda Aydıncık-Gözce arasında Yenikaş-T4 Tünelinde (Soğuksu ) yapılan çalışmalar nedeniyle trafik kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Taşucu Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-31T02:59:18.754413"
+                "updated_at": "2026-12-31T10:33:58.268664"
             }
         },
         {
@@ -237,24 +335,7 @@
                 "description": "Kayseri Kuzey Çevre yolunun 33-37.km.leri arasında yol yapım çalışması olduğundan şerit daraltılması esnasında ulaşım kontrollü olarak sağlanmaktadır..",
                 "extracted_keyword": "Kayseri Kuzey Çevre yolunun 33 Yolu",
                 "category": "road_work",
-                "updated_at": "2026-12-31T02:59:18.880723"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    29.541161,
-                    39.129055
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Malatya-Elazığ yolunun 62-63.km.leri arasında bulunan Tohma Köprüsünde 12.11.2026 tarihi itibariyle sanat yapıları çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Tohma Köprüsü",
-                "category": "road_work",
-                "updated_at": "2026-12-31T02:59:19.052811"
+                "updated_at": "2026-12-31T10:33:58.375960"
             }
         }
     ]
