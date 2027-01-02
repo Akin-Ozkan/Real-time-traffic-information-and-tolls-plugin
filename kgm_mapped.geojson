@@ -15,7 +15,7 @@
                 "description": "Tarsus-Adana-Gaziantep Otoyolunun Gaziantep Organize Sanayi Bölgesi Kavşağında yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Gaziantep Otoyolunun Gaziantep Organize Sanayi Bölgesi Kavşağı",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:32.174229"
+                "updated_at": "2027-01-02T15:43:50.295998"
             }
         },
         {
@@ -32,7 +32,7 @@
                 "description": "Gaziantep-Şanlıurfa Otoyolunun Suruç Kavşağı-Şanlıurfa Batı Kavşağı Kesimi 6-10.km.leri arasında üstyapı onarım çalışmaları nedeniyle Şanlıurfa istikametinde 2 şerit trafiğe kapatılarak ulaşım sol şeritten kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Şanlıurfa Otoyolunun Suruç Kavşağı",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:32.289870"
+                "updated_at": "2027-01-02T15:43:50.430762"
             }
         },
         {
@@ -49,7 +49,7 @@
                 "description": "Ankara-Kırıkkale-Delice Otoyolu yapım çalışmaları nedeniyle Kırıkkale-Kırşehir yolunun 10.km.sinde Kırıkkale istikametinde ulaşım servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:32.403714"
+                "updated_at": "2027-01-02T15:43:50.562672"
             }
         },
         {
@@ -66,7 +66,7 @@
                 "description": "Selçuk-Ortaklar-Aydın yolunun 27-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Selçuk Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:32.533839"
+                "updated_at": "2027-01-02T15:43:50.689962"
             }
         },
         {
@@ -83,7 +83,41 @@
                 "description": "Aksaray-Nevşehir yolunun 29-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Aksaray Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:32.664012"
+                "updated_at": "2027-01-02T15:43:50.824212"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    31.5167049,
+                    41.2907465
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Zonguldak-Devrek-Mengen yolunun 50-53.km.leri arasında üstyapı yenileme çalışmaları nedeniyle Ankara istikameti trafiğe kapatılarak ulaşım Zonguldak istikametinden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Zonguldak Yolu",
+                "category": "road_work",
+                "updated_at": "2027-01-02T15:43:51.148902"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    32.6891823,
+                    39.9972677
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Susuz-Ardahan yolunun 0-5.km.leri arasında yol yapım çalışmaları nedeniyle sürücülerin trafik işaret ve işaretçilerine dikkat etmeleri gerekmektedir.",
+                "extracted_keyword": "Susuz Yolu",
+                "category": "road_work",
+                "updated_at": "2027-01-02T15:43:51.286148"
             }
         },
         {
@@ -100,7 +134,7 @@
                 "description": "Ardeşen-Fındıklı yolunun 0-31.km.leri arasında bulunan muhtelif kesimlerde trafik başüstü levhası montaj çalışması nedeniyle ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
                 "extracted_keyword": "Ardeşen Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T08:28:33.144546"
+                "updated_at": "2027-01-02T15:43:51.410554"
             }
         }
     ]
