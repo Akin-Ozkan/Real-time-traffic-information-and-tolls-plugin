@@ -6,16 +6,50 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    37.2193692,
+                    36.7212829
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Tarsus-Adana-Gaziantep Otoyolunun Gaziantep Organize Sanayi Bölgesi Kavşağında yol yapım çalışmaları nedeniyle ulaşım kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Gaziantep Otoyolunun Gaziantep Organize Sanayi Bölgesi Kavşağı",
+                "category": "road_work",
+                "updated_at": "2027-01-02T08:28:32.174229"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    38.424693,
+                    36.974913
+                ]
+            },
+            "properties": {
+                "source": "KGM",
+                "description": "Gaziantep-Şanlıurfa Otoyolunun Suruç Kavşağı-Şanlıurfa Batı Kavşağı Kesimi 6-10.km.leri arasında üstyapı onarım çalışmaları nedeniyle Şanlıurfa istikametinde 2 şerit trafiğe kapatılarak ulaşım sol şeritten kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Şanlıurfa Otoyolunun Suruç Kavşağı",
+                "category": "road_work",
+                "updated_at": "2027-01-02T08:28:32.289870"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     34.0317405,
                     39.9463895
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Ankara-Kırıkkale-Delice Otoyolu yapım çalışmaları nedeniyle Ankara-Kırıkkale yolunun 19.kilometresinde 28.12.2026-05.01.2027 tarihleri arasında kiriş montaj çalışmaları yapılacağından Kırıkkale-Ankara istikameti saat \"08.00-17.00 arasında\" 15 dakikalık periyotlarla trafiğe kapatılacaktır.",
+                "description": "Ankara-Kırıkkale-Delice Otoyolu yapım çalışmaları nedeniyle Kırıkkale-Kırşehir yolunun 10.km.sinde Kırıkkale istikametinde ulaşım servis yolundan sağlanmaktadır.",
                 "extracted_keyword": "Delice Otoyolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T01:34:15.857030"
+                "updated_at": "2027-01-02T08:28:32.403714"
             }
         },
         {
@@ -23,50 +57,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    28.2934335,
-                    37.8311225
+                    27.703872,
+                    38.084173
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Aydın-Denizli Otoyolu 0-1 ile 16-17 km'leri arasında yürütülecek olan şev çalışması nedeniyle Denizli istikameti Emniyet ve sağ şeritler trafiğe kapatılmış olup, Trafik akışı orta ve sol şeridinden sağlanmaktadır.",
-                "extracted_keyword": "Denizli Otoyolu",
+                "description": "Selçuk-Ortaklar-Aydın yolunun 27-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
+                "extracted_keyword": "Selçuk Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T01:34:16.136694"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    26.6442108,
-                    39.5556753
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Çanakkale-Ezine-Ayvacık  yolunun 20-24.km.leri arasında  yol yapım çalışmaları nedeniyle bölünmüş yolun Çanakkale-Ezine istikameti trafiğe kapatılmış olup, ulaşım Ezine-Çanakkale istikametinden çift yönlü olarak sağlanmaktadır.",
-                "extracted_keyword": "Çanakkale Yolu",
-                "category": "road_work",
-                "updated_at": "2027-01-02T01:34:16.291970"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    32.3707221,
-                    37.7977068
-                ]
-            },
-            "properties": {
-                "source": "KGM",
-                "description": "Seydişehir-Akseki yolunun 30 ile 33.km'leri arasında yol yapım çalışması nedeniyle sürücülerin trafik işaret ve işaretlemelerine dikkat etmesi gerekmektedir.",
-                "extracted_keyword": "Seydişehir Yolu",
-                "category": "road_work",
-                "updated_at": "2027-01-02T01:34:16.452486"
+                "updated_at": "2027-01-02T08:28:32.533839"
             }
         },
         {
@@ -80,10 +80,10 @@
             },
             "properties": {
                 "source": "KGM",
-                "description": "Aksaray-Ortaköy yolunun 25-27. km.leri arasında yol yapım çalışmaları nedeniyle ulaşım kontrollü sağlanmaktadır.",
+                "description": "Aksaray-Nevşehir yolunun 29-31.km.leri arasında yol yapım çalışmaları nedeniyle ulaşım bölünmüş yolun bir bölümünden iki yönlü olarak sağlanmaktadır.",
                 "extracted_keyword": "Aksaray Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T01:34:16.597719"
+                "updated_at": "2027-01-02T08:28:32.664012"
             }
         },
         {
@@ -91,16 +91,16 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    35.4756329,
-                    40.8665893
+                    41.0152438,
+                    41.2015128
                 ]
             },
             "properties": {
                 "source": "KGM",
-                "description": "Samsun-Ankara yolunun 22-25 km'leri arasında (Havza tüneli) bakım çalışmaları nedeni ile ulaşım kontrollü olarak sağlanmaktadır.",
-                "extracted_keyword": "Samsun Yolu",
+                "description": "Ardeşen-Fındıklı yolunun 0-31.km.leri arasında bulunan muhtelif kesimlerde trafik başüstü levhası montaj çalışması nedeniyle ulaşım tek şeritten kontrollü olarak sağlanmaktadır.",
+                "extracted_keyword": "Ardeşen Yolu",
                 "category": "road_work",
-                "updated_at": "2027-01-02T01:34:16.763182"
+                "updated_at": "2027-01-02T08:28:33.144546"
             }
         }
     ]
